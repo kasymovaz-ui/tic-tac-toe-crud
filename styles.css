@@ -1,0 +1,120 @@
+/* Custom styles for Tic-Tac-Toe game in pastel colors */
+body {
+    background: linear-gradient(135deg, #f3e7e9, #d4e4f7, #e6f0fa);
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-4px);
+}
+
+h1 {
+    color: #5a4a78;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.cell {
+    background: #f8e1e9;
+    border-radius: 0.6rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.06);
+}
+
+.cell:hover {
+    background: #f1d4e0;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.cell:active {
+    transform: scale(0.95);
+}
+
+#playerName {
+    border: 2px solid #e2d6e8;
+    border-radius: 0.6rem;
+    padding: 0.5rem;
+    transition: border-color 0.3s ease;
+}
+
+#playerName:focus {
+    border-color: #a8b5e1;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(168, 181, 225, 0.2);
+}
+
+#addPlayer {
+    background: #b8d8d8;
+    transition: all 0.3s ease;
+}
+
+#addPlayer:hover {
+    background: #a0c4c4;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#resetGame {
+    background: #d4a5a5;
+    transition: all 0.3s ease;
+}
+
+#resetGame:hover {
+    background: #c89090;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#gameStatus {
+    color: #5a4a78;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+#playerList li {
+    background: #f9f0f5;
+    transition: all 0.3s ease;
+}
+
+#playerList li:hover {
+    background: #f1e6ef;
+    transform: translateX(4px);
+}
+
+#scoreboard li {
+    background: #e6f0fa;
+    transition: all 0.3s ease;
+}
+
+#scoreboard li:hover {
+    background: #d9e6f5;
+    transform: translateX(4px);
+}
+
+.edit-player {
+    color: #7a9cc6;
+    transition: all 0.3s ease;
+}
+
+.edit-player:hover {
+    color: #5a7ca6;
+    transform: scale(1.1);
+}
+
+.delete-player {
+    color: #d4a5a5;
+    transition: all 0.3s ease;
+}
+
+.delete-player:hover {
+    color: #b58585;
+    transform: scale(1.1);
+}

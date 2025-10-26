@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe with CRUD</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center justify-center">
+    <div class="container mx-auto p-4 max-w-4xl">
+        <h1 class="text-3xl font-bold text-center mb-6">Tic-Tac-Toe</h1>
+        
+        <!-- Player Management Section -->
+        <div class="mb-8 bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-xl font-semibold mb-4">Player Management</h2>
+            <div class="flex flex-col sm:flex-row gap-4 mb-4">
+                <input id="playerName" type="text" placeholder="Enter player name" class="border p-2 rounded flex-1">
+                <button id="addPlayer" class="bg-blue-500 text-white p-2 rounded hover:bg-blue-600">Add Player</button>
+            </div>
+            <ul id="playerList" class="space-y-2"></ul>
+        </div>
+
+        <!-- Game Board Section -->
+        <div class="mb-8 bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-xl font-semibold mb-4">Game Board</h2>
+            <div id="gameBoard" class="grid grid-cols-3 gap-2 w-64 mx-auto">
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="0"></div>
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="1"></div>
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="2"></div>
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="3"></div>
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="4"></div>
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="5"></div>
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="6"></div>
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="7"></div>
+                <div class="cell bg-gray-200 h-20 flex items-center justify-center text-2xl font-bold cursor-pointer" data-index="8"></div>
+            </div>
+            <p id="gameStatus" class="text-center mt-4 text-lg"></p>
+            <button id="resetGame" class="mt-4 bg-green-500 text-white p-2 rounded hover:bg-green-600 mx-auto block">Reset Game</button>
+        </div>
+
+        <!-- Scoreboard Section -->
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-xl font-semibold mb-4">Scoreboard</h2>
+            <ul id="scoreboard" class="space-y-2"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
